@@ -1,10 +1,8 @@
 # AI and ExpertSystems - Project
 
-# 🧠 Cannibals & Missionaries Problem (Prolog)
+## 🧠 Cannibals & Missionaries Problem (Prolog)
 
-This project is an implementation of the classic **Cannibals and Missionaries problem** using the **Prolog programming language**, developed for the course *Artificial Intelligence and Expert Systems*.
-
-The goal is to safely move all cannibals and missionaries from the left side of the river to the right side without violating the safety constraints.
+This project is an implementation of the classic **Cannibals and Missionaries problem** using the **Prolog programming language**, developed for the course *Artificial Intelligence and Expert Systems*. The goal is to safely move all cannibals and missionaries from the left side of the river to the right side without violating the safety constraints.
 
 ---
 
